@@ -1,0 +1,127 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\GitHub Projects\\JokeCenter\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9B5A7143-AFD6-4880-B4DD-98A599462649}|JokeCenter\\JokeCenter.csproj|d:\\github projects\\jokecenter\\jokecenter\\data\\migrations\\00000000000000_createidentityschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B5A7143-AFD6-4880-B4DD-98A599462649}|JokeCenter\\JokeCenter.csproj|solutionrelative:jokecenter\\data\\migrations\\00000000000000_createidentityschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B5A7143-AFD6-4880-B4DD-98A599462649}|JokeCenter\\JokeCenter.csproj|d:\\github projects\\jokecenter\\jokecenter\\views\\jokes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9B5A7143-AFD6-4880-B4DD-98A599462649}|JokeCenter\\JokeCenter.csproj|solutionrelative:jokecenter\\views\\jokes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B5A7143-AFD6-4880-B4DD-98A599462649}|JokeCenter\\JokeCenter.csproj|d:\\github projects\\jokecenter\\jokecenter\\controllers\\jokescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B5A7143-AFD6-4880-B4DD-98A599462649}|JokeCenter\\JokeCenter.csproj|solutionrelative:jokecenter\\controllers\\jokescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B5A7143-AFD6-4880-B4DD-98A599462649}|JokeCenter\\JokeCenter.csproj|d:\\github projects\\jokecenter\\jokecenter\\models\\joke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B5A7143-AFD6-4880-B4DD-98A599462649}|JokeCenter\\JokeCenter.csproj|solutionrelative:jokecenter\\models\\joke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B5A7143-AFD6-4880-B4DD-98A599462649}|JokeCenter\\JokeCenter.csproj|d:\\github projects\\jokecenter\\jokecenter\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B5A7143-AFD6-4880-B4DD-98A599462649}|JokeCenter\\JokeCenter.csproj|solutionrelative:jokecenter\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 217,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "00000000000000_CreateIdentitySchema.cs",
+              "DocumentMoniker": "D:\\GitHub Projects\\JokeCenter\\JokeCenter\\Data\\Migrations\\00000000000000_CreateIdentitySchema.cs",
+              "RelativeDocumentMoniker": "JokeCenter\\Data\\Migrations\\00000000000000_CreateIdentitySchema.cs",
+              "ToolTip": "D:\\GitHub Projects\\JokeCenter\\JokeCenter\\Data\\Migrations\\00000000000000_CreateIdentitySchema.cs",
+              "RelativeToolTip": "JokeCenter\\Data\\Migrations\\00000000000000_CreateIdentitySchema.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T01:13:47.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\GitHub Projects\\JokeCenter\\JokeCenter\\Views\\Jokes\\Create.cshtml",
+              "RelativeDocumentMoniker": "JokeCenter\\Views\\Jokes\\Create.cshtml",
+              "ToolTip": "D:\\GitHub Projects\\JokeCenter\\JokeCenter\\Views\\Jokes\\Create.cshtml",
+              "RelativeToolTip": "JokeCenter\\Views\\Jokes\\Create.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-05T01:09:26.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "JokesController.cs",
+              "DocumentMoniker": "D:\\GitHub Projects\\JokeCenter\\JokeCenter\\Controllers\\JokesController.cs",
+              "RelativeDocumentMoniker": "JokeCenter\\Controllers\\JokesController.cs",
+              "ToolTip": "D:\\GitHub Projects\\JokeCenter\\JokeCenter\\Controllers\\JokesController.cs",
+              "RelativeToolTip": "JokeCenter\\Controllers\\JokesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T01:01:37.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Joke.cs",
+              "DocumentMoniker": "D:\\GitHub Projects\\JokeCenter\\JokeCenter\\Models\\Joke.cs",
+              "RelativeDocumentMoniker": "JokeCenter\\Models\\Joke.cs",
+              "ToolTip": "D:\\GitHub Projects\\JokeCenter\\JokeCenter\\Models\\Joke.cs",
+              "RelativeToolTip": "JokeCenter\\Models\\Joke.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T00:58:54.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\GitHub Projects\\JokeCenter\\JokeCenter\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "JokeCenter\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\GitHub Projects\\JokeCenter\\JokeCenter\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "JokeCenter\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T00:58:12.403Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 241,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
